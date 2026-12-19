@@ -22,12 +22,9 @@ in `.sha256`: they're checksums VA Claim uses to check its updates, not somethin
 
 1. Double-click the downloaded zip. It becomes **VA Claim**.
 2. Drag **VA Claim** into your **Applications** folder.
-3. Open it. The first time, macOS says it can't check VA Claim for malicious software (it isn't
-   registered with Apple yet). Click **Done**, not Move to Trash.
-4. Open **System Settings → Privacy & Security**, scroll down, and next to *"VA Claim" was blocked*
-   click **Open Anyway**. Confirm with your password or Touch ID, then click **Open**.
+3. Open VA Claim. If your Mac asks whether to open an app downloaded from the internet, click **Open**.
 
-You only do this once. VA Claim opens normally after that, and updates install themselves.
+VA Claim is signed with an Apple Developer ID and checked by Apple. Updates are offered inside the app.
 
 ## Install on Windows
 
