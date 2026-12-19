@@ -12,14 +12,11 @@ no cloud and no tracking.
 
 ## Download
 
-Open **[Releases](../../releases/latest)** and download the file for your computer:
+- **Windows 10 or 11:** [download VA-Claim-Windows-Setup.exe](https://github.com/flemingkenneth-maker/va-claim-releases/releases/latest/download/VA-Claim-Windows-Setup.exe)
+- **Mac** (Apple silicon, M1 or later, macOS 11 or later; Intel Macs aren't supported yet): [download VA-Claim-Mac.zip](https://github.com/flemingkenneth-maker/va-claim-releases/releases/latest/download/VA-Claim-Mac.zip)
 
-| Computer | File |
-|---|---|
-| Mac (Apple silicon — M1 or later, macOS 11+) | `VA-Claim-<version>-mac.zip` |
-| Windows 10 or 11 | `VA-Claim-Setup-<version>.exe` |
-
-*(Intel Macs aren't supported yet — the current build is Apple-silicon only.)*
+Each link downloads the newest version. On the [Releases](../../releases/latest) page, ignore the files ending
+in `.sha256`: they're checksums VA Claim uses to check its updates, not something to open.
 
 ## Install on a Mac
 
@@ -34,7 +31,7 @@ You only do this once. VA Claim opens normally after that, and updates install t
 
 ## Install on Windows
 
-1. Run `VA-Claim-Setup-<version>.exe`.
+1. Run `VA-Claim-Windows-Setup.exe`.
 2. Windows may show **"Windows protected your PC"** (it isn't signed yet). Click **More info → Run anyway**.
 3. Follow the installer. VA Claim appears in the Start menu.
 
