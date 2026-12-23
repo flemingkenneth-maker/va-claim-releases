@@ -20,8 +20,8 @@ in `.sha256`: they're checksums BlueSoil Claims uses to check its updates, not s
 
 ## Install on a Mac
 
-1. Double-click the downloaded zip. It becomes the app (its file is still named **VA Claim**).
-2. Drag it into your **Applications** folder.
+1. Double-click the downloaded zip. It becomes **BlueSoil Claims**.
+2. Drag it into your **Applications** folder. Already have the old app, called **VA Claim**? Quit it and move it to the Trash first. Your data stays.
 3. Open BlueSoil Claims. If your Mac asks whether to open an app downloaded from the internet, click **Open**.
 
 BlueSoil Claims is signed with an Apple Developer ID and checked by Apple. Updates are offered inside the app.
